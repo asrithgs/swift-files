@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | SwiftFiles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* 🌈 Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #ae8c11 0%, #da4c10 100%);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    header h1 {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    header nav a:hover {
+      color: #ffe259;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 80px 20px 60px;
+      color: #fff;
+      background: rgba(255,255,255,0.05);
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.8;
+      opacity: 0.9;
+    }
+
+    /* Content Section */
+    .content {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      margin-top: auto;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- 🌟 Header -->
+  <header>
+    <h1>SwiftFiles</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" style="font-weight:600;">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 🌟 Hero -->
+  <section class="hero">
+    <h2>About Us</h2>
+    <p>
+      SwiftFiles is your personal digital vault a smarter way to store, organize, and manage every asset you own.  
+      From electronics and properties to financial investments, we make it effortless to keep documents safe, deadlines tracked, and assets always within reach.
+    </p>
+  </section>
+
+  <!-- 🌟 Content Cards -->
+  <section class="content">
+    <div class="card">
+      <h3>📂 Unified Asset Management</h3>
+      <p>
+        Keep all your asset details—bills, warranties, agreements—in one secure place.  
+        No more searching through folders or emails.
+      </p>
+    </div>
+    <div class="card">
+      <h3>⏳ Smart Reminders</h3>
+      <p>
+        Never miss a warranty expiry, insurance renewal, or document deadline again.  
+        SwiftFiles sends timely alerts to keep you ahead.
+      </p>
+    </div>
+    <div class="card">
+      <h3>🔒 Bank-Grade Security</h3>
+      <p>
+        Your privacy is our priority. All your data is encrypted and protected to ensure your assets remain yours—always.
+      </p>
+    </div>
+    <div class="card">
+      <h3>🌐 Anytime, Anywhere</h3>
+      <p>
+        Access your documents securely across devices with seamless cloud backup and sharing options.
+      </p>
+    </div>
+  </section>
+
+  <!-- 🌟 Footer -->
+  <footer>
+    © 2025 SwiftFiles – Secure. Smart. Simple.
+  </footer>
+</body>
+</html>
